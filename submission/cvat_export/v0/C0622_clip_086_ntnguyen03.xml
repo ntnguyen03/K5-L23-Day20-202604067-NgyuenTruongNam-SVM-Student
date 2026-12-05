@@ -1,0 +1,275 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>31</id>
+      <name>clip_086_v0_ntnguyen03</name>
+      <size>50</size>
+      <mode>interpolation</mode>
+      <overlap>0</overlap>
+      <created>2026-12-04 16:14:40.124323+00:00</created>
+      <updated>2026-12-04 16:15:54.317858+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>49</stop_frame>
+      <frame_filter />
+      <segments>
+        <segment>
+          <id>31</id>
+          <start>0</start>
+          <stop>49</stop>
+          </segment>
+      </segments>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#ffd400</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>position</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>L1</default_value>
+              <values>L1
+R1
+L2
+R2
+other</values>
+            </attribute>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+other</values>
+            </attribute>
+            <attribute>
+              <name>kind</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>single</default_value>
+              <values>single
+double</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#ff7f0e</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#d62728</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>red
+yellow
+green
+off
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>vehicle</default_value>
+              <values>vehicle
+pedestrian
+beacon</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#1f77b4</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>prohibitory</default_value>
+              <values>prohibitory
+mandatory
+warning
+information
+supplementary
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+      <original_size>
+        <width>1280</width>
+        <height>720</height>
+      </original_size>
+      <source>clip_086.mp4</source>
+    </task>
+    <dumped>2026-12-04 16:16:52.026497+00:00</dumped>
+  </meta>
+  <track id="0" label="traffic_sign" source="file">
+    <box frame="27" keyframe="1" outside="0" occluded="0" xtl="852.00" ytl="424.00" xbr="868.00" ybr="440.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="28" keyframe="1" outside="0" occluded="0" xtl="852.00" ytl="424.00" xbr="868.50" ybr="440.50" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="29" keyframe="1" outside="0" occluded="0" xtl="852.00" ytl="424.00" xbr="869.00" ybr="441.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="30" keyframe="1" outside="0" occluded="0" xtl="852.00" ytl="424.00" xbr="869.50" ybr="441.50" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="31" keyframe="1" outside="0" occluded="0" xtl="852.00" ytl="424.00" xbr="870.00" ybr="442.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="32" keyframe="1" outside="0" occluded="0" xtl="858.00" ytl="422.00" xbr="876.00" ybr="440.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="33" keyframe="1" outside="0" occluded="0" xtl="864.00" ytl="420.00" xbr="882.00" ybr="438.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="34" keyframe="1" outside="0" occluded="0" xtl="872.00" ytl="418.00" xbr="891.00" ybr="437.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="35" keyframe="1" outside="0" occluded="0" xtl="880.00" ytl="416.00" xbr="900.00" ybr="436.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="36" keyframe="1" outside="0" occluded="0" xtl="889.00" ytl="415.00" xbr="911.00" ybr="436.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="37" keyframe="1" outside="0" occluded="0" xtl="898.00" ytl="414.00" xbr="922.00" ybr="436.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="38" keyframe="1" outside="0" occluded="0" xtl="908.00" ytl="410.00" xbr="933.00" ybr="435.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="39" keyframe="1" outside="0" occluded="0" xtl="918.00" ytl="406.00" xbr="944.00" ybr="434.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="40" keyframe="1" outside="0" occluded="0" xtl="930.00" ytl="403.00" xbr="957.00" ybr="430.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="41" keyframe="1" outside="0" occluded="0" xtl="942.00" ytl="400.00" xbr="970.00" ybr="426.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="42" keyframe="1" outside="0" occluded="0" xtl="961.00" ytl="396.00" xbr="990.50" ybr="424.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="43" keyframe="1" outside="0" occluded="0" xtl="980.00" ytl="392.00" xbr="1011.00" ybr="422.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="44" keyframe="1" outside="0" occluded="0" xtl="999.00" ytl="388.00" xbr="1031.50" ybr="420.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="45" keyframe="1" outside="0" occluded="0" xtl="1018.00" ytl="384.00" xbr="1052.00" ybr="418.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="46" keyframe="1" outside="0" occluded="0" xtl="1045.00" ytl="381.00" xbr="1080.00" ybr="415.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="47" keyframe="1" outside="0" occluded="0" xtl="1072.00" ytl="378.00" xbr="1108.00" ybr="412.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="48" keyframe="1" outside="0" occluded="0" xtl="1107.00" ytl="370.00" xbr="1146.00" ybr="407.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="49" keyframe="1" outside="0" occluded="0" xtl="1142.00" ytl="362.00" xbr="1184.00" ybr="402.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+  </track>
+  <track id="1" label="lane" source="file">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="758.00,566.00;780.00,586.00;816.00,614.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="1" keyframe="1" outside="0" occluded="0" points="758.00,570.00;781.33,591.33;815.33,619.33" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="2" keyframe="1" outside="0" occluded="0" points="758.00,574.00;782.67,596.67;814.67,624.67" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="3" keyframe="1" outside="0" occluded="0" points="758.00,578.00;784.00,602.00;814.00,630.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="4" keyframe="1" outside="1" occluded="0" points="758.00,578.00;784.00,602.00;814.00,630.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="758.00,584.00;788.00,614.00;818.00,646.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="16" keyframe="1" outside="0" occluded="0" points="760.00,590.00;790.00,620.67;820.00,652.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="17" keyframe="1" outside="0" occluded="0" points="762.00,596.00;792.00,627.33;822.00,658.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="18" keyframe="1" outside="0" occluded="0" points="764.00,602.00;794.00,634.00;824.00,664.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="19" keyframe="1" outside="0" occluded="0" points="794.00,625.00;825.00,659.00;856.00,690.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="20" keyframe="1" outside="0" occluded="0" points="824.00,648.00;856.00,684.00;888.00,716.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline frame="21" keyframe="1" outside="1" occluded="0" points="824.00,648.00;856.00,684.00;888.00,716.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </track>
+</annotations>

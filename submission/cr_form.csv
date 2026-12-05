@@ -1,0 +1,4 @@
+cr_id,team,proposer,evidence,rule_id,current_rule,problem,proposed_rule,impact,status,coach_note
+CR-01,C0622,ntnguyen03,clip_086 f20,R-TRK-2,Chỉ bám phần nhìn thấy.,Phản sáng có thể bị nhầm là vạch.,Chỉ nối qua vùng nhòe khi xác nhận hướng vạch ở hai frame lân cận.,Giảm gán vạch thừa.,chưa gửi,
+CR-02,C0622,ntnguyen03,clip_004 f3,R-TRK-1,Giữ ID của cùng phần tử.,Biển gần mép dịch nhanh và checker báo ứng viên QCV-21.,"Xác nhận nhận dạng bằng hình, màu, vị trí gắn ở hai frame kề trước khi kết luận đổi ID.",Giảm tách track do camera.,chưa gửi,
+CR-03,C0622,ntnguyen03,clip_084 f30,R-LIGHT-1,Cập nhật màu theo frame đổi trạng thái.,Đèn xanh bị lóa và quầng che viền thân.,Dùng viền thân đèn nhìn được để vẽ. Nếu không đọc được màu thì dùng unknown.,Giảm box lỏng do ánh sáng.,chưa gửi,

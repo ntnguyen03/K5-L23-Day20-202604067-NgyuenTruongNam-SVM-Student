@@ -1,17 +1,10 @@
 # Nhóm Day 20
 
-- Level học: …
-- Hình thức: nhóm / cá nhân (giữ một)
-- Mã nhóm hoặc mã cá nhân Coach cấp: …
-- Làm cá nhân: nhóm đối chiếu trên overlap clip (mã + tài khoản GitHub): …
+- Level học: Chờ xác nhận theo lớp.
+- Hình thức: cá nhân.
+- Mã cá nhân: C0622.
+- Nhóm đối chiếu overlap: Chưa có thông tin đối chiếu.
 
 | Tài khoản GitHub | Vai vòng 1 → vòng 2 | Phần việc hoặc tệp phụ trách |
 |---|---|---|
-| … | … | … |
-| … | … | … |
-| … | … | … |
-| … | … | … |
-
-Thêm một dòng nếu nhóm có 5 người.
-
-Nếu lớp yêu cầu đối chiếu MSSV, điền thông tin đó qua kênh nộp của lớp.
+| ntnguyen03 | Annotator và phụ trách guideline → rà nhãn và tổng hợp QA | Guideline, bản gán cá nhân, nhật ký ca khó, phiếu QC và memo. |

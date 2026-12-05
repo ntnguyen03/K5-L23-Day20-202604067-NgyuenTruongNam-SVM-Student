@@ -1,0 +1,4 @@
+ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-01,clip_086,20,Vạch đứt trắng bên phải mờ dưới ánh đèn.,Gán phần thấy hoặc dừng track tại vùng không đủ căn cứ.,C,R-TRK-2,CR-01,"Quan sát tự rà, chờ đối chiếu"
+EC-02,clip_004,3,Biển cấm ở gần mép phải đổi vị trí nhanh theo chuyển động camera.,Giữ ID khi xác nhận cùng biển qua frame kề; tạo ID mới nếu khác biển.,B,R-TRK-1,CR-02,"Quan sát tự rà, chờ đối chiếu"
+EC-03,clip_084,30,Quầng xanh của đèn làm biên hình học khó thấy.,Ôm thân tín hiệu thấy được; không tính quầng. Màu unknown khi không phân biệt được.,B,R-LIGHT-1,CR-03,"Quan sát tự rà, chờ đối chiếu"
