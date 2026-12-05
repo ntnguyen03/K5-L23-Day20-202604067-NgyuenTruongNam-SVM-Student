@@ -1,6 +1,6 @@
 # Nhóm Day 20
 
-- Level học: Chờ xác nhận theo lớp.
+- Level học: Level 2.
 - Hình thức: cá nhân.
 - Mã cá nhân: C0622.
 - Nhóm đối chiếu overlap: Chưa có thông tin đối chiếu.
